@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;700;900&display=swap');
+
+:root {
+    --gris: #f5f5f5;
+    --rojo: #ff4048;
+    --negro: #333;
+    --blanco: #ffffff;
+    --tipografia_1: "Inter", sans-serif;
+    --grueso: 900;
+    --regular: 600;
+    --delgado: 200;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--tipografia_1);
+    color: var(--negro);
+    font-weight: var(--delgado);
+    background-color: var(--blanco);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.margen {
+    padding: 15px;
+}
+
+.ancho {
+    max-width: 1200px;
+    margin-inline: auto;
+    width: 100%;
+}
+
+.centrar {
+    text-align: center;
+}
+
+.btn_subir {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 50;
+    width: 38px;
+    height: 38px;
+    background-color: var(--rojo);
+    color: var(--blanco);
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.barra_navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+i.icono_menu {
+    display: none;
+    color: var(--rojo);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.barra_navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.barra_navegacion a {
+    text-decoration: none;
+    color: var(--negro);
+    font-size: 13px;
+    font-weight: var(--regular);
+    padding-bottom: 5px;
+}
+
+.barra_navegacion ul a:hover {
+    border-bottom: var(--rojo) 2px solid;
+}
+
+.rslides {
+    position: relative;
+    list-style: none;
+    overflow: hidden;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.rslides li {
+    position: absolute;
+    display: none;
+    width: 100%;
+    left: 0;
+    top: 0;
+}
+
+.rslides li:first-child {
+    position: relative;
+    display: block;
+    float: left;
+}
+
+.rslides img {
+    display: block;
+    height: auto;
+    float: left;
+    width: 100%;
+    border: 0;
+}
+
+.callbacks_container {
+    position: relative;
+    margin: auto;
+}
+
+.callbacks_container img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.callbacks_container ul {
+    margin: 0px;
+}
+
+.callbacks_nav {
+    position: absolute;
+    top: 52%;
+    left: 10%;
+    opacity: 0.7;
+    z-index: 3;
+    text-indent: -9999px;
+    overflow: hidden;
+    text-decoration: none;
+    height: 61px;
+    width: 38px;
+    background: transparent url("imagenes/flechas.png") no-repeat left top;
+    margin-top: -45px;
+}
+
+.callbacks_nav.next {
+    background-position: right top;
+    left: 90%;
+}
+
+.carrusel_info {
+    position: absolute;
+    z-index: 2;
+    text-align: right;
+    left: 75%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+    width: 370px;
+}
+
+.contenedor_carrusel {
+    position: relative;
+}
+
+.carrusel_info h1 {
+    text-align: right;
+    color: var(--rojo);
+    font-size: 50px;
+    line-height: 56px;
+    font-weight: var(--grueso);
+}
+
+.carrusel_info p {
+    text-align: right;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.btn_rojo {
+    text-decoration: none;
+    color: var(--blanco);
+    background-color: var(--rojo);
+    padding: 13px 28px;
+    display: inline-block;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: var(--regular);
+}
+
+.encabezado {
+    text-align: center;
+    font-weight: var(--grueso);
+    font-size: 36px;
+    margin: 50px auto 30px;
+}
+
+.contenedor_servicios {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.tarjeta_servicios {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+}
+
+.tarjeta_servicios i {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--rojo);
+    font-size: 34px;
+    margin: 0 auto 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta_servicios h3 {
+    font-size: 14px;
+    font-weight: var(--grueso);
+    margin-bottom: 10px;
+}
+
+.tarjeta_servicios p {
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.fondo_gris {
+    background-color: var(--gris);
+    padding-block: 40px;
+}
+
+.contenedor_galeria {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.galeria_imagenes {
+    flex: 1.3;
+    display: grid;
+    grid-template: repeat(2, auto) / repeat(2, 1fr);
+}
+
+.galeria_imagenes a {
+    display: block;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.galeria_imagenes img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: all 0.5s;
+}
+
+.galeria_imagenes a:hover img {
+    transform: scale(1.08);
+}
+
+.galeria_info {
+    flex: 1;
+    text-align: left;
+    padding: 20px 30px;
+}
+
+.galeria_info span {
+    font-weight: var(--grueso);
+}
+
+.galeria_info h2 {
+    margin-bottom: 20px;
+    font-size: 35px;
+    line-height: 44px;
+    font-weight: var(--delgado);
+}
+
+.galeria_info p {
+    font-size: 14px;
+    line-height: 22px;
+    max-width: 420px;
+}
+
+.pie-pagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 30px;
+    border-top: 1px solid #e5e5e5;
+    margin-top: 40px;
+}
+
+.pie-pagina h3 {
+    font-size: 13px;
+    font-weight: var(--delgado);
+}
+
+.pie-pagina ul {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+}
+
+.pie-pagina ul a {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--negro);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+.pie-pagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 30px;
+    border-top: 1px solid #e5e5e5;
+    margin-top: 40px;
+}
+
+.pie-pagina h3 {
+    font-size: 13px;
+    font-weight: var(--delgado);
+}
+
+.pie-pagina ul {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+}
+
+.pie-pagina ul a {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--negro);
+    text-decoration: none;
+    font-size: 13px;
+}

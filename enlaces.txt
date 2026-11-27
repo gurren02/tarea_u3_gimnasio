@@ -1,0 +1,5 @@
+Repositorio en Github:
+https://github.com/gurren02/tarea_u3_gimnasio
+
+Despliege en la en web:
+https://gurren02.github.io/tarea_u3_gimnasio/

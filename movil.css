@@ -1,0 +1,109 @@
+@media(max-width: 430px) {
+    .barra_navegacion {
+        flex-wrap: wrap;
+    }
+
+    i.icono_menu {
+        display: inline-block;
+    }
+
+    .barra_navegacion ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background-color: var(--rojo);
+        margin-top: 10px;
+    }
+
+    .barra_navegacion ul li {
+        width: 100%;
+        border-bottom: 1px dotted var(--blanco);
+    }
+
+    .barra_navegacion ul a {
+        display: block;
+        color: var(--blanco);
+        padding: 12px 15px;
+    }
+
+    .callbacks_container img {
+        height: 320px;
+    }
+
+    .callbacks_nav {
+        left: 2%;
+    }
+
+    .callbacks_nav.next {
+        left: 90%;
+    }
+
+    .carrusel_info {
+        left: 50%;
+        top: 50%;
+        width: 72%;
+        text-align: center;
+        background-color: rgba(255, 64, 72, 0.55);
+        padding: 22px 15px;
+    }
+
+    .carrusel_info h1 {
+        font-size: 32px;
+        line-height: 36px;
+        text-align: center;
+        color: var(--blanco);
+    }
+
+    .carrusel_info p {
+        display: none;
+    }
+
+    .encabezado {
+        font-size: 28px;
+        margin: 35px auto 20px;
+    }
+
+    .contenedor_servicios {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .tarjeta_servicios {
+        padding: 30px 20px;
+        border: 1px solid #eeeeee;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .contenedor_galeria {
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+
+    .galeria_imagenes {
+        width: 100%;
+        grid-template: repeat(4, auto) / auto;
+        grid-gap: 12px;
+        padding: 0 15px;
+    }
+
+    .galeria_info {
+        width: 100%;
+        padding: 10px 15px;
+    }
+
+    .pie-pagina {
+        flex-direction: column;
+        gap: 15px;
+        padding-block: 25px;
+    }
+
+    .pie-pagina h3 {
+        display: none;
+    }
+
+    .btn_subir {
+        right: 15px;
+        bottom: 20px;
+    }
+}
